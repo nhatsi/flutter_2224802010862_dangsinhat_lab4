@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "992058653314",
+    "project_id": "contactsappfirebase-c40de",
+    "storage_bucket": "contactsappfirebase-c40de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992058653314:android:31224d804a7d22f238d29b",
+        "android_client_info": {
+          "package_name": "com.example.flutter_2224802010862_dangsinhat_lab4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfbaRElx2zxpi8cfNPnE9Nc9CAporzFVQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
